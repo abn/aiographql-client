@@ -761,14 +761,14 @@ files = [
 
 [[package]]
 name = "filelock"
-version = "4.2.4"
+version = "4.3.0"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "filelock-4.2.4-py3-none-any.whl", hash = "sha256:301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e"},
-    {file = "filelock-4.2.4.tar.gz", hash = "sha256:c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d"},
+    {file = "filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"},
+    {file = "filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1"},
 ]
 
 [[package]]
@@ -2914,7 +2914,7 @@ files = [
     {file = "typing_extensions-4.16.0-py3-none-any.whl", hash = "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"},
     {file = "typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"},
 ]
-markers = {main = "extra == \"aiohttp\" and python_version < \"3.13\" or python_version < \"3.15\" and (extra == \"pydantic\" or extra == \"httpx\") or python_version >= \"3.15\" and extra == \"pydantic\"", docs = "python_version < \"3.15\" and python_version >= \"3.12\""}
+markers = {main = "extra == \"aiohttp\" and python_version < \"3.13\" or python_version < \"3.15\" and (extra == \"httpx\" or extra == \"pydantic\") or python_version >= \"3.15\" and extra == \"pydantic\"", docs = "python_version < \"3.15\" and python_version >= \"3.12\""}
 
 [[package]]
 name = "typing-inspection"
