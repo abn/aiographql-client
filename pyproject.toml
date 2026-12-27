@@ -25,7 +25,7 @@ dynamic = [
 ]
 dependencies = [
     "cafeteria >=1.0,<2.0",
-    "graphql-core >=3.0,<4.0",
+    "graphql-core >=3.3.2,<4.0",
     "orjson (>=3.11.7,<4.0.0)",
 ]
 

@@ -914,14 +914,14 @@ files = [
 
 [[package]]
 name = "graphql-core"
-version = "3.3.1"
+version = "3.3.2"
 description = "GraphQL-core is a Python port of GraphQL.js, the JavaScript reference implementation for GraphQL."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "graphql_core-3.3.1-py3-none-any.whl", hash = "sha256:43ebcd0d9a0662a71b1a2f6562ba863d253057ec11cbc45835b2e2683a0a3770"},
-    {file = "graphql_core-3.3.1.tar.gz", hash = "sha256:8d9b6f95fb66b58b260904cf9e191f422782620533ec8fa0c96ab941b6659a2a"},
+    {file = "graphql_core-3.3.2-py3-none-any.whl", hash = "sha256:d83f49ee18d2db89fb575dab6ffefa8aa1bf5f60dff8a6781db6f63420041348"},
+    {file = "graphql_core-3.3.2.tar.gz", hash = "sha256:15d6eee7d4364fbc202833bc6bd0d504004d8ae7c0aaf620fa884d8e437622f2"},
 ]
 
 [[package]]
@@ -2914,7 +2914,7 @@ files = [
     {file = "typing_extensions-4.16.0-py3-none-any.whl", hash = "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"},
     {file = "typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"},
 ]
-markers = {main = "extra == \"aiohttp\" and python_version < \"3.13\" or python_version < \"3.15\" and (extra == \"pydantic\" or extra == \"httpx\") or python_version >= \"3.15\" and extra == \"pydantic\"", docs = "python_version < \"3.15\" and python_version >= \"3.12\""}
+markers = {main = "extra == \"aiohttp\" and python_version < \"3.13\" or python_version < \"3.15\" and (extra == \"httpx\" or extra == \"pydantic\") or python_version >= \"3.15\" and extra == \"pydantic\"", docs = "python_version < \"3.15\" and python_version >= \"3.12\""}
 
 [[package]]
 name = "typing-inspection"
@@ -3297,4 +3297,4 @@ pydantic = ["pydantic"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "6fbbffa81948b39f765bb9429a40f0fefc63e034f0d1bb6191e4466daa17c2fb"
+content-hash = "3d30c6a5a61b0a81c9ca53f4ff62f1f4af8f98576a1942506b538ecc27d99e5e"
